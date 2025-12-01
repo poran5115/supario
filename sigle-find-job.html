@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <script src="bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="fontawesome-free-5.15.1-web/css/all.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.15.0/dist/cdn.min.js"></script>
+    <!-- Vendor CSS Files -->
+    <link href="codes/vendor/animate.css/animate.min.css" rel="stylesheet">
+   
+    <link href="codes/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+    <link href="codes/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="codes/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header x-data="{navshow:false}" @scroll.window="navshow=window.scrollY>100 ? true:false">
+        <nav class=" header-2 navbar navbar-expand-lg  navbar-light fixed-top " :class="{ 'header' :navshow}">
+            <div class="container">
+
+                <a class="navbar-brand" href="#"> <img src="OIP (10).webp" alt=""
+                        style="width: 60px ;height: 60px;" class="rounded-circle">
+                    Superio</a>
+
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link " aria-current="page" href="index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item ">
+                            <a class="nav-link active fw-bold" href="find-job.html" aria-expanded="false">
+                                find job </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="employer.html">employer</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="candidate.html">candidate</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link " href="blog.html">blog</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">page</a>
+                            <ul class="dropdown-menu">
+                              <li><a class="dropdown-item" href="about.html">About</a></li>
+                              <li><a class="dropdown-item" href="pricing.html">pricing</a></li>
+                              <li><a class="dropdown-item" href="Faq's.html">FAQ'S</a></li>
+                              <li><a class="dropdown-item" href="term.html">Terms</a></li>
+                              <li><a class="dropdown-item" href="contact.html">contact</a></li>
+                            </ul>
+                          </li>
+                    </ul>
+                </div>
+
+
+            </div>
+        </nav>
+
+    </header>
+
+    <section class="p-4 "  style="background-color: rgb(201, 236, 247);">
+        <div class="container">
+            <div class="row">
+
+
+
+
+
+                <div class="col-12 col-md-12 col-lg-8">
+
+
+                    <div class="container my-5 bg-light" data-aos="fade-right" data-aos-duration="1000">
+                        <div class="row">
+
+                            <div class="col-12 col-sm-12 col-md-12 col-lg-12  ">
+                                <div class="card  p-3 ">
+                                    <div class="card-body">
+                                        <div class="container">
+                                            <div class="row justify-content-center align-items-center ">
+
+                                                <div class="col-12 col-md-12 col-lg-12">
+                                                    <p class="fw-bold">software engineer(android),libraries </p>
+                                                    <p class="text-muted">
+                                                        <span class="m-1"><i class="fa fa-envelope"></i> segment</span>
+                                                        <span class="m-1"><i class="fa fa-home"></i> Herat/AFG</span>
+                                                        <span class="m-1"><i class="fa fa-clock"></i> 10 minutes
+                                                            ago</span>
+                                                        <span class="m-1"><i class="fa fa-hospital"></i> 30$</span>
+                                                    </p>
+                                                    <button class="btn btn-primary rounded-pill ">full time</button>
+                                                    <button class="btn btn-success rounded-pill ">private</button>
+                                                    <button
+                                                        class="btn btn-warning rounded-pill text-light">Urgent</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-12 col-sm-12 col-md-12 col-lg-12 ">
+                                <img src="photo/group.png" alt="" class="img-fluid">
+                                <h3 class="my-2 p-3"> job description</h3>
+                                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sed, pariatur iusto.
+                                    Aspernatur sapiente qui, tempore laudantium facere necessitatibus pariatur voluptas
+                                    vel rem veniam. Harum perspiciatis, numquam exercitationem dolor repudiandae
+                                    expedita.</p>
+
+                                <h3 class="my-2 p-3"> job description</h3>
+                                <ul class="lh-3">
+                                    <li class="my-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint
+                                        ullam at
+                                        quia
+                                        autem</li>
+                                    <li>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint ullam at quia
+                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab voluptatum cum
+                                        laborum rs tempora iusto voluptatem amet explicabo?
+                                        autem</li>
+                                    <li class="my-3">Lorem ipsum dolor sit amet, consectetur Lorem, ipsum dolor sit amet
+                                        consectetur
+                                        adipisicing elit. Eos voluptatibus expedita maiores excepturi nostrum.
+                                        autem</li>
+                                    <li>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint ullam at quia
+                                        autem</li>
+                                    <li class="my-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint
+                                        ullam at quia
+                                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                        autem</li>
+                                    <li>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint ullam at quia
+                                        autem</li>
+                                </ul>
+
+
+
+
+                                <h3 class="my-2 p-3"> job description</h3>
+                                <ul class="lh-3">
+
+                                    <li class="my-3">Lorem ipsum dolor sit amet, consectetur Lorem, ipsum dolor sit .
+                                    </li>
+                                    <li>Lorem ipsum dolor sit amet, consectetur adipisicing elit. </li>
+                                    <li class="my-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint
+                                        ullam at quia
+                                    </li>
+                                    <li>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint ullam at </li>
+                                </ul>
+                            </div>
+
+                            <div
+                                class="col-12 col-sm-12 col-md-12 col-lg-12 my-4 p-3 justify-content-center align-items-center">
+                                <button class="btn btn-light rounded-pill">shared this job</button>
+
+                                <button class="btn btn-primary "><i class="fab fa-facebook"></i>facebook</button>
+                                <button class="btn btn-info"><i class="fab fa-twitter"></i>twitter</button>
+                                <button class="btn btn-success"><i class="fab fa-linkedin"></i>linked in</button>
+
+                            </div>
+                            <div class="col-12 col-sm-12 col-md-12 col-lg-12 ">
+
+
+                                <h2>related jobs</h2>
+                                <p class="text-muted"> 2025 jobs live-234 added today</p>
+                            </div>
+
+                            <div class="col-12 col-sm-12 col-md-12 col-lg-12  ">
+                                <div class="card  p-3 ">
+                                    <div class="card-body">
+                                        <div class="container">
+                                            <div class="row justify-content-center align-items-center ">
+                                                <div class="col-12 col-md-12 col-lg-2">
+                                                    <i class="fab fa-linkedin bg-dark fa-4x text-light p-3"></i>
+                                                </div>
+                                                <div class="col-12 col-md-12 col-lg-10">
+                                                    <p class="fw-bold">software engineer(android),libraries </p>
+                                                    <p class="text-muted">
+                                                        <span class="m-1"><i class="fa fa-envelope"></i> segment</span>
+                                                        <span class="m-1"><i class="fa fa-home"></i> Herat/AFG</span>
+                                                        <span class="m-1"><i class="fa fa-clock"></i> 10 minutes
+                                                            ago</span>
+                                                        <span class="m-1"><i class="fa fa-hospital"></i> 30$</span>
+                                                    </p>
+                                                    <button class="btn btn-primary rounded-pill ">full time</button>
+                                                    <button class="btn btn-success rounded-pill ">private</button>
+                                                    <button
+                                                        class="btn btn-warning rounded-pill text-light">Urgent</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-12 col-sm-12 col-md-12 col-lg-12  my-3">
+                                <div class="card  p-3 ">
+                                    <div class="card-body">
+                                        <div class="container">
+                                            <div class="row justify-content-center align-items-center ">
+                                                <div class="col-12 col-md-12 col-lg-2">
+                                                    <i class="fab fa-linkedin bg-dark fa-4x text-light p-3"></i>
+                                                </div>
+                                                <div class="col-12 col-md-12 col-lg-10">
+                                                    <p class="fw-bold">software engineer(android),libraries </p>
+                                                    <p class="text-muted">
+                                                        <span class="m-1"><i class="fa fa-envelope"></i> segment</span>
+                                                        <span class="m-1"><i class="fa fa-home"></i> Herat/AFG</span>
+                                                        <span class="m-1"><i class="fa fa-clock"></i> 10 minutes
+                                                            ago</span>
+                                                        <span class="m-1"><i class="fa fa-hospital"></i> 30$</span>
+                                                    </p>
+                                                    <button class="btn btn-primary rounded-pill ">full time</button>
+                                                    <button class="btn btn-success rounded-pill ">private</button>
+                                                    <button
+                                                        class="btn btn-warning rounded-pill text-light">Urgent</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                            <div class="col-12 col-sm-12 col-md-12 col-lg-12  my-3">
+                                <div class="card  p-3 ">
+                                    <div class="card-body">
+                                        <div class="container">
+                                            <div class="row justify-content-center align-items-center ">
+                                                <div class="col-12 col-md-12 col-lg-2">
+                                                    <i class="fab fa-linkedin bg-dark fa-4x text-light p-3"></i>
+                                                </div>
+                                                <div class="col-12 col-md-12 col-lg-10">
+                                                    <p class="fw-bold">software engineer(android),libraries </p>
+                                                    <p class="text-muted">
+                                                        <span class="m-1"><i class="fa fa-envelope"></i> segment</span>
+                                                        <span class="m-1"><i class="fa fa-home"></i> Herat/AFG</span>
+                                                        <span class="m-1"><i class="fa fa-clock"></i> 10 minutes
+                                                            ago</span>
+                                                        <span class="m-1"><i class="fa fa-hospital"></i> 30$</span>
+                                                    </p>
+                                                    <button class="btn btn-primary rounded-pill ">full time</button>
+                                                    <button class="btn btn-success rounded-pill ">private</button>
+                                                    <button
+                                                        class="btn btn-warning rounded-pill text-light">Urgent</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-12 col-sm-12 col-md-12 col-lg-12  my-3">
+                                <div class="card  p-3 ">
+                                    <div class="card-body">
+                                        <div class="container">
+                                            <div class="row justify-content-center align-items-center ">
+                                                <div class="col-12 col-md-12 col-lg-2">
+                                                    <i class="fab fa-linkedin bg-dark fa-4x text-light p-3"></i>
+                                                </div>
+                                                <div class="col-12 col-md-12 col-lg-10">
+                                                    <p class="fw-bold">software engineer(android),libraries </p>
+                                                    <p class="text-muted">
+                                                        <span class="m-1"><i class="fa fa-envelope"></i> segment</span>
+                                                        <span class="m-1"><i class="fa fa-home"></i> Herat/AFG</span>
+                                                        <span class="m-1"><i class="fa fa-clock"></i> 10 minutes
+                                                            ago</span>
+                                                        <span class="m-1"><i class="fa fa-hospital"></i> 30$</span>
+                                                    </p>
+                                                    <button class="btn btn-primary rounded-pill ">full time</button>
+                                                    <button class="btn btn-success rounded-pill ">private</button>
+                                                    <button
+                                                        class="btn btn-warning rounded-pill text-light">Urgent</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="col-12 col-md-12 col-lg-4 bg-light rounded p-4 my-5" data-aos="fade-left" data-aos-duration="1000">
+                    <aside class="px-2">
+                        <h3 class="mt-3">search by keywords</h3>
+                        <div class="input-group my-2">
+                            <i class="input-group-text fa fa-search"></i>
+                            <input type="search" class="form-control" placeholder="job titles,keywords, or content">
+                        </div>
+
+
+                        <h3 class="mt-3">location</h3>
+                        <div class="input-group my-2">
+                            <i class="input-group-text fa fa-home"></i>
+                            <input type="text" class="form-control" placeholder="city or postcode">
+                        </div>
+
+                        <div class="text-center"><label for="customRange" class="form-label">radius around selected
+                                destination</label>
+                            <input type="range" class="form-range " id="customRange">
+                            <button class="btn btn-primary my-2">100km</button>
+                        </div>
+
+
+                        <h3 class="mt-3">category</h3>
+                        <div class="input-group my-2">
+                            <i class="input-group-text fa fa-hospital"></i>
+                            <select class="form-select">
+                                <option>choose a category</option>
+                                <option>hospital</option>
+                                <option>education</option>
+                                <option>buisness</option>
+                                <option>economic</option>
+                            </select>
+
+                        </div>
+
+
+                        <h3 class="my-5">Job type</h3>
+                        <div class="form-check form-switch my-4">
+                            <input class="form-check-input" type="radio" id="freelancer" name="lightmode" value="yes"
+                                checked>
+                            <label class="form-check-label" for="freelancer">freelancer</label>
+                        </div>
+                        <div class="form-check form-switch my-4">
+                            <input class="form-check-input" type="radio" id="full time" name="lightmode" value="yes"
+                                checked>
+                            <label class="form-check-label" for="full time">full time</label>
+                        </div>
+                        <div class="form-check form-switch my-4">
+                            <input class="form-check-input" type="radio" id="part time" name="lightmode" value="yes"
+                                checked>
+                            <label class="form-check-label" for="part time">part time</label>
+                        </div>
+
+                        <div class="form-check form-switch my-4">
+                            <input class="form-check-input" type="radio" id="temporary" name="lightmode" value="yes"
+                                checked>
+                            <label class="form-check-label" for="temporary">temporary</label>
+                        </div>
+
+
+                        <h3>job location</h3>
+
+                        <div class="col-12 col-lg-12 col-md-12 rounded">
+
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d52702.13213622749!2d62.169870353782706!3d34.353449099225266!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3f3ce6a894be6cf7%3A0x9db9f81752d677c4!2sHerat%2C%20Afghanistan!5e0!3m2!1sen!2s!4v1758691842358!5m2!1sen!2s"
+                                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+
+
+
+
+                        <div class="text-center"><label for="customRange" class="form-label">salary</label>
+                            <input type="range" class="form-range " id="customRange">
+                            <button class="btn btn-primary my-2">0$ 20000$</button>
+                        </div>
+
+                        <h3>tags</h3>
+                        <div class="text-center p-3">
+                            <button class="btn " style="background-color: white;color: black;"> app</button>
+                            <button class="btn  " style="background-color: white;color: black;"> administrative</button>
+                        </div>
+                        <div class="text-center p-3">
+                            <button class="btn " style="background-color: white;color: black;"> android</button>
+                            <button class="btn  " style="background-color: white;color: black;"> woredpress</button>
+                        </div>
+
+                        <div class="text-center p-3">
+                            <button class="btn " style="background-color: white;color: black;"> design</button>
+                            <button class="btn  " style="background-color: white;color: black;"> react</button>
+                        </div>
+
+                        <div
+                            class="col-12 col-md-12  col-lg-12 bg-light py-5 mt-5 px-2 rounded  justify-content-center">
+                            <aside>
+                                <h3>contact us</h3>
+                                <form action="" method="post">
+                                    <div class="mt-3">
+                                        <input type="text" class="form-control" placeholder="your name">
+                                    </div>
+
+                                    <div class="mt-3">
+                                        <input type="email" class="form-control" placeholder="email address">
+                                    </div>
+                                    <textarea name="" id="" cols="30" rows="10"
+                                        class="w-100 rounded border-0 my-4 p-4">message</textarea>
+
+                                    <input type="submit" class="btn btn-primary w-100" value="send message">
+                                </form>
+                            </aside>
+                        </div>
+
+                    </aside>
+                </div>
+            </div>
+        </div>
+
+
+
+
+    </section>
+
+
+
+
+
+
+
+    <!-- footer section -->
+    <section style="background-color: rgb(214, 238, 245);">
+        <div class="contianer p-5">
+            <div class="row align-items-center justify-content-start">
+                <div class="col-6 col-sm-6 col-md-6 col-lg-4">
+                    <a class="navbar-brand fw-bold" href="#"> <img src="OIP (10).webp" alt=""
+                            style="width: 60px ;height: 60px;" class="rounded-circle">
+                        Superio</a>
+                    <p class="fw-bold">call us</p>
+                    <p class="text-primary">+93745278019</p>
+                    <p>4mail heravy,beckrabad</p>
+                    <p>1405 herat afghanistan</p>
+                    <a href="poranakrami502@gmail.com"></a>
+
+                </div>
+
+                <div class="col-6 col-sm-6 col-md-4 col-lg-2 ">
+                    <p class="fw-bold">for candidates</p>
+                    <a href="#" class="text-decoration-none text-dark d-block">browse jobs</a>
+                    <a href="#" class="text-decoration-none text-dark d-block">browse categories</a>
+                    <a href="#" class="text-decoration-none text-dark d-block">candidate dashboard</a>
+                    <a href="#" class="text-decoration-none text-dark d-block">job alerts</a>
+                    <a href="#" class="text-decoration-none text-dark d-block">my bookmarks</a>
+                </div>
+                <div class="col-6 col-sm-6 col-md-4 col-lg-2 ">
+                    <p class="fw-bold">for emplowers</p>
+                    <a href="#" class="text-decoration-none text-dark d-block">browse candidates</a>
+                    <a href="#" class="text-decoration-none text-dark d-block">emplower dashboard</a>
+                    <a href="#" class="text-decoration-none text-dark d-block">add job</a>
+                    <a href="#" class="text-decoration-none text-dark d-block">job package</a>
+                </div>
+
+                <div class="col-6 col-sm-6 col-md-4 col-lg-2 ">
+                    <p class="fw-bold">about us</p>
+                    <a href="#" class="text-decoration-none text-dark d-block">about us</a>
+                    <a href="#" class="text-decoration-none text-dark d-block">job page invioce</a>
+                    <a href="#" class="text-decoration-none text-dark d-block">terms page</a>
+                    <a href="#" class="text-decoration-none text-dark d-block">blog</a>
+                    <a href="#" class="text-decoration-none text-dark d-block">contact</a>
+                </div>
+
+            </div>
+        </div>
+        <footer class="text-center p-3" style="background-color: rgb(201, 225, 233);">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <small>@2025 superio by my themes . all right reserved.</small>
+                    </div>
+                    <div class="col-md-6">
+                        <i class="fab fa-facebook "></i>
+                        <i class="fab fa-linkedin"></i>
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-telegram"></i>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </section>
+    <!-- end of footer section -->
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+</body>
+
+</html>
